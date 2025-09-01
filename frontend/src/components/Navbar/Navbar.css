@@ -1,0 +1,151 @@
+
+
+.Navbar{
+    padding:0px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo{
+    width:150px;
+}
+.logo{
+    height:120px;
+}
+.navbar-menu{
+    display: flex;
+    list-style: none;
+    gap:20px;
+    color:rgb(193, 162, 100);
+    font-size: 18px;
+    cursor:pointer;
+}
+
+.navbar-right{
+     display: flex;
+     align-items: center;
+     gap:40px;
+    }
+
+.Navbar button{
+    background: transparent;
+    font-size: 16px;
+    color:#49557e;
+    border: 1px solid rgb(193, 162, 100) ;
+    padding:10px 30px;
+     border-radius:50px;
+     cursor: pointer;
+     transition: 0.3s;
+} 
+.Navbar button:hover{
+    background-color: rgb(193, 150,100);
+}
+.Navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid rgb(193, 162, 100);
+}
+
+.navbar-search-icon{
+    position: relative;
+}
+
+.navbar-search-icon .dot{
+    position:absolute;
+    min-width:10px;
+    min-height: 10px;
+    background-color:#6F9D58;
+    border-radius: 5px;
+    top:-8px;
+    right:-8px;
+}
+.navbar-profile{
+    position: relative;
+    display:inline-block;
+}
+.nav-profile-dropdown {
+    position: absolute;
+    right: 0;
+    z-index: 10;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s linear 0.2s, opacity 0.2s linear;
+}
+
+.navbar-profile:hover .nav-profile-dropdown{
+    visibility: visible;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #B2E0DA;
+    padding: 12px 25px;
+    border-radius: 4px;
+    border: 1px solid rgb(193, 162, 100);
+    outline: 2px solid white;
+    list-style: none;
+    transition-delay: 0s;
+}
+.nav-profile-dropdown li{
+     display: flex;
+     align-items: center;
+     gap:10px;
+     cursor: pointer;
+}
+.nav-profile-dropdown img{
+    width:20px;
+}
+.nav-profile-dropdown li:hover{
+    color:rgb(193, 162, 100);
+}
+@media (max-width:1050px){
+    .navbar .logo{
+        width:140px;
+
+    }
+    .navbar-menu{
+        gap:20px;
+        font-size: 17px;
+    }
+    .navbar-right{
+        gap:30px;
+    }
+    .navbar-right img{
+        width:32px;
+    }
+    .navbar-right button{
+        padding:8px 25px;
+    }
+
+}
+@media (max-width:900px){
+    .navbar .logo{
+        width:120px;
+
+    }
+    .navbar-menu{
+        gap:15px;
+        font-size: 15px;
+    }
+    .navbar-right{
+        gap:20px;
+    }
+    .navbar-right img{
+        width:20px;
+    }
+    .navbar-right button{
+        padding:7px 20px;
+        font-size: 15px;
+    }
+
+
+}
+
+@media (max-width:750px){
+   
+    .navbar-menu{
+      display: none;
+    }
+    
+
+}
